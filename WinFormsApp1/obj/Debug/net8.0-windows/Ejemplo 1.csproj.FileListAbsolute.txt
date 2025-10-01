@@ -1,0 +1,16 @@
+C:\Users\.NET\source\repos\WinFormsApp1\WinFormsApp1\bin\Debug\net8.0-windows\Ejemplo 1.exe
+C:\Users\.NET\source\repos\WinFormsApp1\WinFormsApp1\bin\Debug\net8.0-windows\Ejemplo 1.deps.json
+C:\Users\.NET\source\repos\WinFormsApp1\WinFormsApp1\bin\Debug\net8.0-windows\Ejemplo 1.runtimeconfig.json
+C:\Users\.NET\source\repos\WinFormsApp1\WinFormsApp1\bin\Debug\net8.0-windows\Ejemplo 1.dll
+C:\Users\.NET\source\repos\WinFormsApp1\WinFormsApp1\bin\Debug\net8.0-windows\Ejemplo 1.pdb
+C:\Users\.NET\source\repos\WinFormsApp1\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.Form1.resources
+C:\Users\.NET\source\repos\WinFormsApp1\WinFormsApp1\obj\Debug\net8.0-windows\Ejemplo 1.csproj.GenerateResource.cache
+C:\Users\.NET\source\repos\WinFormsApp1\WinFormsApp1\obj\Debug\net8.0-windows\Ejemplo 1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\.NET\source\repos\WinFormsApp1\WinFormsApp1\obj\Debug\net8.0-windows\Ejemplo 1.AssemblyInfoInputs.cache
+C:\Users\.NET\source\repos\WinFormsApp1\WinFormsApp1\obj\Debug\net8.0-windows\Ejemplo 1.AssemblyInfo.cs
+C:\Users\.NET\source\repos\WinFormsApp1\WinFormsApp1\obj\Debug\net8.0-windows\Ejemplo 1.csproj.CoreCompileInputs.cache
+C:\Users\.NET\source\repos\WinFormsApp1\WinFormsApp1\obj\Debug\net8.0-windows\Ejemplo 1.dll
+C:\Users\.NET\source\repos\WinFormsApp1\WinFormsApp1\obj\Debug\net8.0-windows\refint\Ejemplo 1.dll
+C:\Users\.NET\source\repos\WinFormsApp1\WinFormsApp1\obj\Debug\net8.0-windows\Ejemplo 1.pdb
+C:\Users\.NET\source\repos\WinFormsApp1\WinFormsApp1\obj\Debug\net8.0-windows\Ejemplo 1.genruntimeconfig.cache
+C:\Users\.NET\source\repos\WinFormsApp1\WinFormsApp1\obj\Debug\net8.0-windows\ref\Ejemplo 1.dll

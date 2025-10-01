@@ -1,0 +1,16 @@
+C:\Users\.NET\source\repos\WinFormsApp1\Ejercicio2\bin\Debug\net8.0-windows\Ejercicio2.exe
+C:\Users\.NET\source\repos\WinFormsApp1\Ejercicio2\bin\Debug\net8.0-windows\Ejercicio2.deps.json
+C:\Users\.NET\source\repos\WinFormsApp1\Ejercicio2\bin\Debug\net8.0-windows\Ejercicio2.runtimeconfig.json
+C:\Users\.NET\source\repos\WinFormsApp1\Ejercicio2\bin\Debug\net8.0-windows\Ejercicio2.dll
+C:\Users\.NET\source\repos\WinFormsApp1\Ejercicio2\bin\Debug\net8.0-windows\Ejercicio2.pdb
+C:\Users\.NET\source\repos\WinFormsApp1\Ejercicio2\obj\Debug\net8.0-windows\Ejercicio2.Form1.resources
+C:\Users\.NET\source\repos\WinFormsApp1\Ejercicio2\obj\Debug\net8.0-windows\Ejercicio2.csproj.GenerateResource.cache
+C:\Users\.NET\source\repos\WinFormsApp1\Ejercicio2\obj\Debug\net8.0-windows\Ejercicio2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\.NET\source\repos\WinFormsApp1\Ejercicio2\obj\Debug\net8.0-windows\Ejercicio2.AssemblyInfoInputs.cache
+C:\Users\.NET\source\repos\WinFormsApp1\Ejercicio2\obj\Debug\net8.0-windows\Ejercicio2.AssemblyInfo.cs
+C:\Users\.NET\source\repos\WinFormsApp1\Ejercicio2\obj\Debug\net8.0-windows\Ejercicio2.csproj.CoreCompileInputs.cache
+C:\Users\.NET\source\repos\WinFormsApp1\Ejercicio2\obj\Debug\net8.0-windows\Ejercicio2.dll
+C:\Users\.NET\source\repos\WinFormsApp1\Ejercicio2\obj\Debug\net8.0-windows\refint\Ejercicio2.dll
+C:\Users\.NET\source\repos\WinFormsApp1\Ejercicio2\obj\Debug\net8.0-windows\Ejercicio2.pdb
+C:\Users\.NET\source\repos\WinFormsApp1\Ejercicio2\obj\Debug\net8.0-windows\Ejercicio2.genruntimeconfig.cache
+C:\Users\.NET\source\repos\WinFormsApp1\Ejercicio2\obj\Debug\net8.0-windows\ref\Ejercicio2.dll
